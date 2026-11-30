@@ -1,0 +1,4 @@
+student_manager
+students.dat
+*.o
+*.out
